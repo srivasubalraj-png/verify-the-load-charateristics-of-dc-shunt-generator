@@ -1,0 +1,1 @@
+# verify-the-load-charateristics-of-dc-shunt-generator
